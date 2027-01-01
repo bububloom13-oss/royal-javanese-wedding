@@ -18,17 +18,18 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- META:END -->
 
-  <meta name="theme-color" content="#F8F5EF">
+  <meta name="theme-color" content="#38251D">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lora:ital@0;1&family=Noto+Sans+Javanese&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/decor.css">
+  <link rel="stylesheet" href="css/royal.css">
 </head>
 <body>
   <noscript><p class="noscript">Aktifkan JavaScript untuk membuka undangan ini.</p></noscript>
@@ -36,6 +37,8 @@
   <!-- A. OPENING COVER -->
   <div class="cover" id="cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
     <div class="cover__frame">
+      <img class="gunungan" src="assets/icons/gunungan.svg" alt="">
+      <p class="aksara" lang="jv" aria-hidden="true">ꦱꦸꦒꦼꦁꦫꦮꦸꦃ</p>
       <p class="eyebrow">The Wedding of</p>
       <h1 class="names" id="cover-title">
         <span data-bind="couple.groom.nickname"></span>
@@ -60,7 +63,8 @@
     <section class="hero" aria-label="Pembuka">
       <img class="hero__photo" data-src="images.hero" alt="Foto utama pasangan" fetchpriority="high">
       <div class="hero__content">
-        <p class="eyebrow">Kami Akan Menikah</p>
+        <img class="gunungan" src="assets/icons/gunungan.svg" alt="">
+      <p class="eyebrow">Kami Akan Menikah</p>
         <h1 class="names" id="hero-title" tabindex="-1">
           <span data-bind="couple.groom.nickname"></span>
           <span class="amp">&amp;</span>
@@ -74,6 +78,7 @@
 
     <!-- C. WEDDING INTRODUCTION -->
     <section class="section intro reveal" aria-labelledby="intro-title">
+      <img class="gunungan" src="assets/icons/gunungan.svg" alt="">
       <h2 id="intro-title" data-bind="texts.introTitle"></h2>
       <p data-bind="texts.intro"></p>
       <div class="divider" aria-hidden="true"></div>
@@ -191,6 +196,7 @@
       <p data-bind="texts.closing"></p>
       <p class="quote" data-bind="texts.thanks"></p>
       <div class="divider" aria-hidden="true"></div>
+      <img class="gunungan" src="assets/icons/gunungan.svg" alt="">
       <p class="eyebrow">Kami yang berbahagia</p>
       <h2 class="names" id="closing-title">
         <span data-bind="couple.groom.nickname"></span>
@@ -257,5 +263,6 @@
   <script src="js/music.js"></script>
   <script src="js/interaction.js"></script>
   <script src="js/decor.js"></script>
+  <script src="js/royal.js"></script>
 </body>
 </html>

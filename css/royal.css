@@ -1,0 +1,81 @@
+/* Royal Javanese Wedding — lapisan tema, dimuat paling akhir */
+:root{--ivory:#FAF7F0;--white:#FAF7F0;--cream:#F3EBDD;--champagne:#D7C19A;--gold:#B08D57;--gold-ink:#74562B;--brown:#38251D;--sogan:#5B3828;--maroon:#642E32;--black:#211B18;
+--font-heading:"Cormorant Garamond",Georgia,serif;--font-body:"Lora",Georgia,serif;--font-royal:"Cinzel",Georgia,serif}
+body{background:var(--cream)}
+h2,.event h3,.gift h3,.timeline h3,.person h3{font-family:var(--font-royal);color:var(--sogan);text-wrap:balance}
+.section--dark h2{color:var(--champagne)}
+.names{font-style:italic;font-weight:600}
+.names .amp,.couple__amp{color:var(--gold)}
+.eyebrow{font-family:var(--font-royal);text-transform:none;letter-spacing:.08em;font-size:.9rem}
+.aksara{font-family:"Noto Sans Javanese",serif;color:var(--champagne);font-size:1.25rem;line-height:2.2}
+.button{font:500 .875rem var(--font-royal);letter-spacing:.08em;background:var(--sogan);border-radius:2px;outline:1px solid var(--gold);outline-offset:3px}
+.button:hover{background:var(--champagne);color:var(--brown)}
+.gunungan{width:4.5rem;margin:0 auto 1rem;flex-shrink:0}
+.flourish::after{width:1.4rem;height:2rem;bottom:-1rem;background:url(../assets/icons/gunungan.svg) center/contain no-repeat var(--cream);transform:translateX(-50%)}
+.section--dark .flourish::after{background-color:var(--sogan)}
+.section{position:relative;background-color:var(--ivory)}
+.section--soft{background:url(../assets/icons/kawung.svg) var(--cream)}
+.section--soft .flourish::after{background-color:var(--cream)}
+.section--dark{background:linear-gradient(rgb(91 56 40/.92),rgb(91 56 40/.92)),url(../assets/icons/kawung.svg)}
+/* pembatas parang */
+.section--soft::before,.section--dark::before,.closing::before{content:"";position:absolute;inset:0 0 auto;height:24px;background:url(../assets/icons/parang.svg) repeat-x;opacity:.7}
+.closing{position:relative;background:var(--brown)}
+.intro>h2{margin-top:1rem}
+.intro blockquote{padding:2rem 1.25rem;border:3px double var(--gold);color:var(--maroon);max-width:32rem}
+/* cover */
+.cover{color:var(--ivory);background:linear-gradient(rgb(33 27 24/.72),rgb(33 27 24/.9)),var(--cover-photo) center/cover,var(--black)}
+.cover.is-open{transform:none;transition:opacity .3s,visibility .3s}
+.cover__frame{border:3px double var(--gold);outline:1px solid var(--gold);outline-offset:6px;background:rgb(56 37 29/.35)}
+.cover .gunungan{width:3.5rem}
+.gate{position:fixed;inset:0;z-index:25;display:flex;pointer-events:none}
+.gate i{flex:1;background:url(../assets/icons/kawung.svg) var(--brown);border:6px double var(--gold);animation:gate 1.6s .25s cubic-bezier(.7,0,.25,1) forwards}
+.gate i+i{--to:101%}
+@keyframes gate{to{transform:translateX(var(--to,-101%))}}
+.hero::after{background:linear-gradient(to top,rgb(33 27 24/.95),rgb(56 37 29/.7) 50%,rgb(33 27 24/.1) 85%)}
+/* lengkung gebyok */
+.person__photo,.closing__photo{border-radius:50% 50% 0 0/32% 32% 0 0;border:4px solid var(--sogan);outline:2px solid var(--gold)}
+.timeline img{border:1px solid var(--gold);padding:5px}
+.timeline::before{background:var(--gold);width:2px}
+.countdown p{border:3px double var(--gold);background:rgb(33 27 24/.35)}
+.countdown strong{font-family:var(--font-royal);color:var(--champagne)}
+.countdown span{text-transform:none}
+.event,.gift{background:var(--ivory);border:3px double var(--gold);outline:1px solid var(--gold);outline-offset:5px}
+.event{border-radius:50% 50% 0 0/4rem 4rem 0 0;padding-top:3rem}
+.event h3,.gift h3{color:var(--maroon)}
+.gallery button{padding:4px;background:var(--champagne)}
+.form{padding:1.5rem;background:var(--ivory);border:3px double var(--gold)}
+.wishes li{border-color:var(--champagne)}
+.wishes strong{color:var(--maroon)}
+.lightbox,.lightbox::backdrop{background:rgb(33 27 24/.97)}
+.music{background:var(--maroon)}
+.dock{background:rgb(56 37 29/.96);border-radius:4px}
+@media(min-width:1024px){.section{padding-block:6rem}.gallery{max-width:64rem}.section>.gallery{max-width:64rem}}
+@media(max-height:700px){.cover .gunungan,.cover .aksara{display:none}}
+@media(prefers-reduced-motion:reduce){.gate{display:none}}
+.has-dock .hero__content{padding-bottom:8.5rem}
+
+/* --- Unsur keraton tambahan --- */
+.melati{position:absolute;top:0;width:1.4rem;pointer-events:none;transform-origin:top;animation:ayun 6s ease-in-out infinite alternate}
+@keyframes ayun{from{rotate:-2deg}to{rotate:2deg}}
+.cover::before,.cover::after{content:"";position:fixed;top:0;bottom:0;width:36px;background:url(../assets/icons/gebyok.svg) var(--brown)}
+.cover::before{left:0}.cover::after{right:0}
+.cover{padding-inline:48px}
+.joglo{display:block;width:100%;max-width:none!important;height:clamp(64px,12vw,130px);margin-top:-1px}
+.sub{color:var(--gold-ink);font-style:italic;margin:-1.5rem auto 2.5rem}
+.section--dark .sub{color:var(--champagne)}
+.intro{background:url(../assets/icons/truntum.svg) var(--ivory)}
+.intro blockquote{background:var(--ivory)}
+.weton{font-family:var(--font-royal);color:var(--gold);margin-top:.5rem}
+/* tata letak mempelai: dua gapura mengapit gunungan */
+.couple__amp{width:4rem;height:6rem;margin-inline:auto;font-size:0;background:url(../assets/icons/gunungan.svg) center/contain no-repeat}
+.person{padding:1.5rem 1rem;background:var(--ivory);border:1px solid var(--gold);border-radius:12rem 12rem 0 0}
+/* galeri editorial */
+.gallery{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:11rem;gap:8px;columns:auto}
+.gallery button{height:100%;margin:0}
+.gallery button:nth-child(3n+1){grid-column:span 2;grid-row:span 2}
+.gallery img{height:100%;object-fit:cover}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:13rem}.gallery button:nth-child(3n+1){grid-column:span 2}}
+/* countdown berbentuk gapura */
+.countdown p{border-radius:50% 50% 0 0/2rem 2rem 0 0;padding-top:1.5rem}
+.section--dark{background:url(../assets/icons/truntum.svg) var(--sogan)}
+@media(min-width:1024px){.couple{max-width:58rem}}
